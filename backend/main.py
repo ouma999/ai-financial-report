@@ -2,7 +2,8 @@
 AI Financial Report Generator — FastAPI Backend
 Integrates Claude AI + Yahoo Finance to generate professional reports
 """
-
+from dotenv import load_dotenv
+load_dotenv()
 from fastapi import FastAPI, HTTPException, BackgroundTasks
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
